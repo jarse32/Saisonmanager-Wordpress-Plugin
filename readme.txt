@@ -5,7 +5,7 @@ Requires at least: 5.3
 Tested up to: 7.1
 Requires PHP: 7.4
 Stable tag: 1.10.1
-License: GPLv2 or later
+License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Zeigt Floorball-Spielpläne, Ergebnisse und Tabellen aus der Saisonmanager-API auf WordPress-Seiten an - per Shortcode, ohne eigene Programmierung.

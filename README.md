@@ -822,3 +822,7 @@ Veröffentlichen eines Updates:
 
 WordPress-Installationen mit dem Plugin zeigen daraufhin (spätestens nach
 12 Std., sofort über "Nach Updates suchen") ein reguläres Update an.
+
+## Lizenz
+
+Dieses Plugin steht unter der [GPL-2.0-or-later](LICENSE).
